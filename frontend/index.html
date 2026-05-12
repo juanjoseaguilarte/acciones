@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Power 4 Scanner</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="header-left">
+      <h1>POWER 4 <span class="scanner-label">SCANNER</span></h1>
+      <div id="live-badge" class="badge badge-offline">OFFLINE</div>
+    </div>
+    <div class="header-center">
+      <div class="tf-tabs">
+        <button class="tf-btn" data-tf="15m">15m</button>
+        <button class="tf-btn active" data-tf="1h">1h</button>
+        <button class="tf-btn" data-tf="4h">4h</button>
+      </div>
+    </div>
+    <div class="header-right">
+      <div class="scan-info">
+        <span id="last-scan-label">Esperando primer scan...</span>
+        <div class="progress-bar-wrap">
+          <div id="progress-bar" class="progress-bar"></div>
+        </div>
+        <span id="next-scan-label"></span>
+      </div>
+      <button id="refresh-btn" class="refresh-btn" title="Forzar actualización">↻</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="columns">
+      <!-- BULLISH column -->
+      <section class="column column-bull">
+        <div class="col-header">
+          <span class="col-dot dot-green"></span>
+          ALCISTAS · Etapa 2
+          <span class="col-count" id="bull-count">—</span>
+        </div>
+        <div id="bull-cards" class="cards-list">
+          <div class="skeleton-wrap">
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BEARISH column -->
+      <section class="column column-bear">
+        <div class="col-header">
+          <span class="col-dot dot-red"></span>
+          BAJISTAS · Etapa 4
+          <span class="col-count" id="bear-count">—</span>
+        </div>
+        <div id="bear-cards" class="cards-list">
+          <div class="skeleton-wrap">
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <span id="footer-info">Universo: — acciones · Método Power 4</span>
+    <span id="scan-errors"></span>
+  </footer>
+
+  <script src="https://unpkg.com/lightweight-charts@4.1.3/dist/lightweight-charts.standalone.production.js"></script>
+  <script src="/js/charts.js"></script>
+  <script src="/js/dashboard.js"></script>
+</body>
+</html>
